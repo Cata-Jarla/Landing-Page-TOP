@@ -146,3 +146,35 @@ button {
     align-self: center;
     margin-left: 500px;
 }
+
+.Section4 {
+    padding: 88px 177px;
+
+}
+
+.Call {
+    background-color: #3882f6;
+    border-radius: 8px;
+    color: #f9faf8;
+    display:flex;
+    padding: 33px 77px;
+    justify-content: space-around;
+}
+
+.Sign {
+      background-color: #3882F6;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 8px;
+    border: 2px solid white;
+    
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f2937;
+    color: white;
+    padding: 20px;
+}
